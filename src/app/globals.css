@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #090b10;
+  --bg-surface: #111520;
+  --bg-surface-elevated: #171c2b;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.24);
+  --pole-red: #e5484d;
+  --pole-purple: #9333ea;
+  --pole-blue: #3b82f6;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html,
+body {
+  background-color: var(--bg-obsidian);
+  color: #f1f5f9;
+  font-family: var(--font-sans);
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Neutral atmospheric observatory background */
+.observatory-bg {
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(147, 51, 234, 0.08), transparent 36%),
+    radial-gradient(circle at 82% 0%, rgba(59, 130, 246, 0.07), transparent 36%),
+    radial-gradient(circle at 50% 100%, rgba(229, 72, 77, 0.05), transparent 40%);
+}
+
+/* Custom bipolar Red <-> Purple <-> Blue range input */
+input[type='range'].tdpp-slider-stance {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #e5484d 0%, #9333ea 50%, #3b82f6 100%);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].tdpp-slider-empathy {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #64748b 0%, #8b5cf6 50%, #d946ef 100%);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].tdpp-slider-neutral {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.25);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].tdpp-slider-stance::-webkit-slider-thumb,
+input[type='range'].tdpp-slider-empathy::-webkit-slider-thumb,
+input[type='range'].tdpp-slider-neutral::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 2.5px solid #0f172a;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.22), 0 4px 14px rgba(0, 0, 0, 0.55);
+  transition: transform 0.12s ease;
+}
+
+input[type='range'].tdpp-slider-stance::-webkit-slider-thumb:hover,
+input[type='range'].tdpp-slider-empathy::-webkit-slider-thumb:hover,
+input[type='range'].tdpp-slider-neutral::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type='range'].tdpp-slider-stance::-moz-range-thumb,
+input[type='range'].tdpp-slider-empathy::-moz-range-thumb,
+input[type='range'].tdpp-slider-neutral::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 2.5px solid #0f172a;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.22), 0 4px 14px rgba(0, 0, 0, 0.55);
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090b10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.36);
+}
